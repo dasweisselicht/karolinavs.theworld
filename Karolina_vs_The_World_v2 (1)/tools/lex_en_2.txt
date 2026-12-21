@@ -1,0 +1,267 @@
+# --- VERBS (forms: past, past participle for irregular)
+act|v||вести себя
+admit|v|admitted|признавать
+amuse|v|amused|забавлять (amused — с усмешкой)
+animate|v|animated|оживлять
+answer|v||отвечать
+appal|v|appalled|ужасать (appalled — в ужасе)
+appall|v|appalled|ужасать (appalled — в ужасе)
+appear|v||появляться
+ask|v||спрашивать; просить
+babble|v||лепетать, болтать
+bake|v|baked|запекать; печь (baked — раскалённый)
+be|v|am/is/are; was/were; been|быть; находиться
+beat|v|beat, beaten|бить; колотить (о сердце — биться)
+become|v|became, become|становиться
+begin|v|began, begun|начинать(ся)
+believe|v||верить; полагать
+belong|v||принадлежать; быть на своём месте
+bemuse|v|bemused|озадачивать
+bend|v|bent, bent|наклоняться
+blaze|v|blazed|пылать, сиять
+blink|v||моргать
+blow|v|blew, blown|дуть (blow one's nose — сморкаться)
+bolt|v||рвануться, броситься прочь
+break|v|broke, broken|ломать (break into — вломиться)
+bring|v|brought, brought|приносить
+brush|v||чистить щёткой
+build|v|built, built|строить
+burn|v|burnt/burned|гореть, жечь
+buy|v|bought, bought|покупать
+call|v||звать; называть; звонить
+care|v||заботиться (care for — любить, нравиться)
+catch|v|caught, caught|ловить, поймать
+change|v||менять(ся)
+chew|v||жевать
+clean|v||чистить (cleaned bone — обглоданная кость)
+close|v||закрывать
+clothe|v|clothed|одевать
+cluster|v||толпиться, собираться группой
+comb|v||расчёсывать
+come|v|came, come|приходить
+comfort|v||утешать
+compete|v||соперничать, состязаться
+conceive|v||задумать, придумать
+conjure|v||вызывать (как по волшебству)
+consider|v||рассматривать, обдумывать
+contemplate|v||размышлять, созерцать
+cost|v|cost, cost|стоить
+create|v||создавать
+crouch|v||пригибаться, припадать к земле
+cry|v|cried|плакать; кричать
+cut|v|cut, cut|резать
+darn|v||штопать
+demand|v||требовать
+depend|v||зависеть
+die|v|died|умирать
+do|v|did, done|делать
+dress|v||одеваться
+drink|v|drank, drunk|пить
+drop|v|dropped|падать, опускаться
+eat|v|ate, eaten|есть
+edge|v|edged|медленно продвигаться
+engross|v|engrossed|поглощать (be engrossed — увлечься)
+exercise|v||упражнять, тренировать
+exhale|v||выдыхать
+explain|v||объяснять
+extinguish|v||гасить
+fade|v||затихать, угасать
+feed|v|fed, fed|кормить; есть (о животных)
+feel|v|felt, felt|чувствовать
+fight|v|fought, fought|драться
+fill|v||наполнять
+find|v|found, found|находить
+finish|v||заканчивать
+fix|v||чинить; настраивать
+flick|v||щёлкнуть, мигнуть
+flicker|v||мелькать, мерцать
+fling|v|flung, flung|бросать (fling oneself — бросаться)
+fly|v|flew, flown|лететь
+follow|v||следовать
+forbid|v|forbade, forbidden|запрещать
+forget|v|forgot, forgotten|забывать
+form|v||образовывать
+frighten|v||пугать
+fry|v|fried|жарить
+function|v||функционировать, работать
+get|v|got, got/gotten|получать; становиться; добраться
+give|v|gave, given|давать
+glow|v||светиться
+go|v|went, gone|идти; ехать
+grow|v|grew, grown|расти; становиться
+handle|v||обслуживать, обращаться
+happen|v||случаться
+hate|v||ненавидеть
+have|v|had, had|иметь
+hear|v|heard, heard|слышать
+help|v||помогать
+hide|v|hid, hidden|прятать (hidden — скрытый)
+hold|v|held, held|держать
+hope|v||надеяться
+hum|v|hummed|гудеть, жужжать
+hurt|v|hurt, hurt|причинять боль, вредить
+imagine|v||представлять себе
+indicate|v||указывать
+install|v|installed|устанавливать (installed — с установкой)
+instal|v|installed|устанавливать (installed — с установкой)
+intersperse|v||перемежать, разнообразить
+join|v||присоединяться
+jump|v||прыгать
+kill|v||убивать
+know|v|knew, known|знать
+laugh|v||смеяться
+learn|v|learnt/learned|учиться, узнавать
+leave|v|left, left|оставлять; уходить
+let|v|let, let|позволять (let's — давай)
+lie|v|lay, lain|лежать
+lift|v||поднимать
+like|v||нравиться, любить
+linger|v||задерживаться
+listen|v||слушать
+live|v||жить
+lock|v||запирать
+look|v||смотреть; выглядеть
+lurk|v||таиться
+make|v|made, made|делать; заставлять
+march|v||маршировать
+massage|v||массировать
+mat|v|matted|спутываться (matted — свалявшийся)
+mean|v|meant, meant|значить; иметь в виду
+mind|v||возражать (mind you — учти)
+move|v||двигаться; переезжать
+mumble|v||бормотать; урчать
+need|v||нуждаться
+nod|v|nodded|кивать
+notice|v||замечать
+obey|v||слушаться
+offspring|v||(как) потомство
+open|v||открывать
+pad|v|padded|ступать мягко (о лапах)
+paint|v||рисовать, писать красками
+pant|v||тяжело дышать
+pass|v||проходить; пролетать
+pat|v|patted|похлопывать
+pause|v||остановиться, помедлить
+pay|v|paid, paid|платить
+persecute|v||преследовать
+perspire|v||потеть
+pick|v||выбирать (pick up — поднять)
+play|v||играть
+power|v||приводить в действие
+prance|v||скакать, гарцевать
+prefer|v|preferred|предпочитать
+prickle|v||колоть, покалывать
+produce|v||производить
+prompt|v||побуждать
+punish|v||наказывать
+purr|v||мурлыкать; тихо урчать
+put|v|put, put|класть
+quiet|v||успокаиваться
+rap|v|rapped|стучать
+read|v|read, read|читать
+realize|v||понимать, осознавать
+recede|v||удаляться, отступать
+remain|v||оставаться
+remember|v||помнить
+repeat|v||повторять
+replace|v||заменять
+reproduce|v||воспроизводить
+respond|v||реагировать, отвечать
+roar|v||рычать, реветь
+rock|v||качать, укачивать
+rumble|v||рокотать, урчать
+run|v|ran, run|бежать
+rustle|v||шелестеть
+say|v|said, said|сказать
+scream|v||кричать, вопить
+scrub|v|scrubbed|скрести, тереть
+seat|v|seated|усаживать (seated — сидящий)
+see|v|saw, seen|видеть
+seem|v||казаться
+seep|v||просачиваться
+sell|v|sold, sold|продавать
+send|v|sent, sent|посылать
+sense|v||ощущать, чувствовать
+sensitize|v||активировать (датчик)
+set|v|set, set|устанавливать, настраивать
+settle|v||успокаивать (nerves settled — нервы успокоились)
+shield|v||заслонять
+shoot|v|shot, shot|стрелять
+show|v|showed, shown|показывать
+shut|v|shut, shut|закрывать
+sicken|v||вызывать отвращение
+sigh|v||вздыхать
+sing|v|sang, sung|петь
+singe|v|singed|опалять
+sit|v|sat, sat|сидеть
+slam|v|slammed|захлопывать(ся)
+sleep|v|slept, slept|спать
+smell|v|smelt/smelled|пахнуть; нюхать
+smile|v||улыбаться
+smoke|v||курить
+snap|v|snapped|огрызнуться, резко сказать
+sob|v|sobbed|рыдать
+sound|v||звучать
+spend|v|spent, spent|тратить; проводить (время)
+spoil|v|spoilt/spoiled|баловать, портить
+spring|v|sprang, sprung|прыгнуть, рвануться
+squint|v||щуриться
+stand|v|stood, stood|стоять
+stare|v||пристально смотреть
+start|v||начинать(ся); выступать (о поте)
+startle|v||пугать, поражать
+starve|v||голодать
+stay|v||оставаться
+step|v|stepped|шагать, ступать
+stroll|v||прогуливаться
+study|v|studied|изучать
+stuff|v||набивать
+subside|v||утихать
+suck|v||засасывать, всасывать
+suppose|v||полагать
+swear|v|swore, sworn|ругаться; клясться
+sweep|v|swept, swept|подметать
+switch|v||переключать
+take|v|took, taken|брать
+talk|v||говорить, разговаривать
+tap|v|tapped|постукивать
+tear|v|tore, torn|рвать
+televise|v||передать по видеосвязи
+tell|v|told, told|сказать; рассказывать
+thatch|v|thatched|крыть соломой (thatched — соломенный)
+think|v|thought, thought|думать
+threaten|v||угрожать
+throw|v|threw, thrown|бросать (throw a switch — дёрнуть рубильник)
+tie|v|tied|завязывать
+travel|v||путешествовать
+treat|v||обращаться
+tremble|v||дрожать
+trust|v||доверять
+try|v|tried|пытаться; пробовать
+turn|v||поворачивать(ся)
+understand|v|understood, understood|понимать
+unlock|v||отпирать
+vacuum|v||засасывать (как пылесос)
+wail|v||выть, причитать
+wait|v||ждать
+walk|v||идти, гулять
+want|v||хотеть
+watch|v||смотреть, наблюдать
+weep|v|wept, wept|плакать
+whirl|v||резко обернуться, закружиться
+wish|v||желать
+wonder|v||интересоваться, задаваться вопросом
+work|v||работать (work off — избавиться)
+yell|v||вопить, кричать
+# --- AUXILIARIES & MODALS
+be|aux|am/is/are; was/were; been|вспомогательный глагол (быть)
+can|aux|could|мочь, уметь
+could|aux||мог бы; мог
+do|aux|did|вспомогательный глагол (вопрос/отрицание)
+have|aux|had|вспомогательный глагол (перфект)
+may|aux|might|возможно; можно
+must|aux||должен
+should|aux||следует, должен бы
+will|aux|would|вспомогательный глагол будущего времени
+would|aux||бы; (в прошлом) будет
+get|aux|got|становиться (get + причастие — пассив)

@@ -1,0 +1,229 @@
+# --- PREPOSITIONS
+about|prep||о, про; около
+above|prep||над
+across|prep||через, по ту сторону
+after|prep||после; за (вслед)
+against|prep||против; к (прислониться)
+along|prep||вдоль, по
+around|prep||вокруг
+as|prep||как, в качестве
+at|prep||в, на, у; на (кого-то)
+before|prep||перед, до
+behind|prep||за, позади
+beyond|prep||за, по ту сторону
+by|prep||у, возле; через, посредством
+down|prep||вниз по, по
+during|prep||во время
+for|prep||для; на (время); за
+from|prep||из, от
+in|prep||в
+into|prep||в (направление)
+like|prep||как, подобно
+near|prep||около, рядом с
+of|prep||(родительный падеж); из
+off|prep||с, от
+on|prep||на; о
+onto|prep||на (направление)
+out|prep||из
+outside|prep||снаружи, за пределами
+over|prep||над; по; через
+save|prep||кроме
+than|prep||чем
+through|prep||через, сквозь
+to|prep||к; в; до
+toward|prep||к, по отношению к
+towards|prep||к, по отношению к
+under|prep||под
+up|prep||вверх по
+with|prep||с
+within|prep||внутри; в пределах
+without|prep||без
+# --- CONJUNCTIONS
+and|conj||и, а
+but|conj||но
+nor|conj||ни, и не
+or|conj||или
+although|conj||хотя
+as|conj||когда; так как; как
+because|conj||потому что
+before|conj||прежде чем
+except|conj||кроме того, что
+for|conj||ибо, так как
+how|conj||как
+if|conj||если; ли
+like|conj||как (разг.)
+since|conj||с тех пор как; так как
+so|conj||так что, чтобы
+than|conj||чем
+that|conj||что, чтобы
+unless|conj||если не
+until|conj||пока не, до тех пор пока
+when|conj||когда
+where|conj||где, куда
+while|conj||пока, в то время как
+why|conj||почему
+with|conj||(при том что)
+# --- DETERMINERS / PRONOUNS
+a|det||неопределённый артикль (один, какой-то)
+an|det||неопределённый артикль (перед гласной)
+the|det||определённый артикль (этот, тот самый)
+all|det||все, весь
+another|det||другой, ещё один
+any|det||любой, какой-нибудь
+both|det||оба
+each|det||каждый
+every|det||каждый
+half|det||половина
+no|det||никакой, нет
+some|det||некоторый, какой-то; немного
+that|det||тот, та, то
+these|det||эти
+this|det||этот, эта, это
+those|det||те
+all|pron||все, всё
+any|pron||любой; сколько-нибудь
+anyone|pron||кто-нибудь
+anything|pron||что-нибудь
+both|pron||оба
+everyone|pron||все, каждый
+everything|pron||всё
+he|pron|him, his|он
+her|pron||её; ей
+himself|pron||себя, сам
+his|pron||его
+i|pron|me, my|я
+it|pron||оно, это
+its|pron||его, её (о предмете)
+itself|pron||себя, само
+me|pron||меня, мне
+my|pron||мой
+mine|pron||мой (самостоятельная форма)
+myself|pron||себя, сам
+none|pron||ни один, никто
+nothing|pron||ничего, ничто
+one|pron||один; (тот,) кто
+other|pron||другой
+our|pron||наш
+ourselves|pron||себя, сами
+she|pron|her|она
+some|pron||некоторые
+someone|pron||кто-то
+something|pron||что-то
+that|pron||то, это; который
+their|pron||их
+them|pron||их, им
+themselves|pron||себя, сами
+there|pron||(there is/are — есть, имеется)
+they|pron|them, their|они
+this|pron||это
+those|pron||те
+us|pron||нас, нам
+we|pron|us, our|мы
+what|pron||что, какой
+whatever|pron||что бы ни
+which|pron||который; что
+who|pron||кто; который
+whom|pron||кого, которого
+you|pron|your|ты, вы
+your|pron||твой, ваш
+yours|pron||твой, ваш (самостоятельная форма)
+yourself|pron||себя, сам
+a|pron||(ошибка разметки) неопределённый артикль
+the|pron||(ошибка разметки) определённый артикль
+’s|pron||us (в let’s — давай)
+# --- NUMERALS
+one|num||один
+two|num||два
+three|num||три
+four|num||четыре
+five|num||пять
+ten|num||десять
+fifteen|num||пятнадцать
+thirty|num||тридцать
+forty|num||сорок
+thousand|num||тысяча
+# --- INTERJECTIONS
+ah|intj||а! ага!
+ha|intj||ха!
+hello|intj||привет; здравствуйте
+no|intj||нет
+now|intj||ну; ну же
+oh|intj||о! ох!
+sure|intj||конечно
+well|intj||ну; что ж
+yes|intj||да
+# --- PARTICLES / CLITICS
+not|part||не
+n’t|part||не (сокращение not)
+to|part||частица инфинитива (to + глагол)
+’s|part||притяжательный признак (чей?)
+’d|aux||сокр. от would / had
+’ll|aux||сокр. от will (будущее время)
+’m|aux||сокр. от am (я есть)
+’re|aux||сокр. от are
+’s|aux||сокр. от is / has
+’ve|aux||сокр. от have
+# --- PROPER NOUNS
+africa|prop||Африка
+aladdin|prop||Аладдин (герой сказок «1001 ночи»)
+aladin|prop||Аладдин (герой сказок «1001 ночи»)
+alice|prop||Алиса (из «Алисы в Стране чудес»)
+china|prop||Китай
+claus|prop||Клаус (Santa Claus — Санта-Клаус)
+dad|prop||папа
+daddy|prop||папочка
+david|prop||Дэвид
+denmark|prop||Дания
+doolittle|prop||Дулиттл (доктор Дулиттл — детская книга о докторе, говорящем с животными)
+dr.|prop||доктор
+electric|prop||электрический (в названии книги)
+father|prop||отец (обращение)
+george|prop||Джордж
+god|prop||Бог
+green|prop||Зелёные (Green Mansions — «Зелёные чертоги», роман У. Х. Хадсона)
+hadley|prop|Hadleys|Хэдли (фамилия)
+hadleys|prop||Хэдли (семья)
+happylife|prop||«Счастливая жизнь» (название дома)
+home|prop||дом (в названии)
+iowa|prop||Айова (штат США)
+i.q.|prop||IQ, коэффициент интеллекта
+jack|prop||Джек
+lamp|prop||лампа (Аладдина)
+lion|prop||лев (в названии книги)
+lord|prop||Господи! (восклицание)
+lydia|prop||Лидия
+magical|prop||волшебный
+mansions|prop||чертоги, особняки (Green Mansions)
+mcclean|prop||Макклин (фамилия)
+mock|prop||Мнимая (Mock Turtle — Черепаха Квази из «Алисы»)
+mom|prop||мама
+mommy|prop||мамочка
+mr.|prop||мистер, господин
+mrs.|prop||миссис, госпожа
+new|prop||Нью- (New York — Нью-Йорк)
+nursery|prop||детская
+oz|prop||Оз (страна из книги «Волшебник страны Оз»)
+pegasus|prop||Пегас (крылатый конь)
+peter|prop||Питер
+pumpkinhead|prop||Тыквоголовый Джек (персонаж книг об Озе)
+rima|prop||Рима (героиня романа «Зелёные чертоги»)
+santa|prop||Санта (Санта-Клаус)
+scrooge|prop||Скрудж (скряга из «Рождественской песни» Диккенса)
+sun|prop||солнце
+sweden|prop||Швеция
+swift|prop||Свифт (Tom Swift — герой юношеских приключенческих книг)
+tom|prop||Том
+turtle|prop||черепаха
+walls|prop||стены
+wendy|prop||Венди
+wonderland|prop||Страна чудес
+york|prop||Йорк (New York — Нью-Йорк)
+sonics|prop||звуковая аппаратура
+awhile|adv||ненадолго, на время
+awhile|adj||ненадолго, на время
+swabber|n|swabbers|мойщик (машинка-уборщик)
+came|aux||пришёл, стал (форма come)
+staying|aux||остаётся (форма stay)
+oven|v||печь, духовка (здесь: «пёк»)
+mcclean’ll|prop||Макклин + will (сокр.: Макклин будет)
+wendy’ll|n||Венди + will (сокр.: Венди будет / сходит)

@@ -1,0 +1,231 @@
+# ПРИЛАГАТЕЛЬНЫЕ (forms: степени сравнения при нерегулярности)
+andere|adj||другой
+ausländisch|adj||иностранный
+blau|adj||синий, голубой
+blond|adj||светлый (о волосах), белокурый
+braun|adj||коричневый; тёмно-русый (о волосах)
+dick|adj||толстый
+dünn|adj||тонкий
+elektrisch|adj||электрический
+falsch|adj||неправильный, ложный
+fein|adj||прекрасный (ирон.); тонкий
+flüssig|adj||жидкий
+fremd|adj||чужой, незнакомый
+gemein|adj||подлый
+groß|adj|größer, am größten|большой
+gut|adj|besser, am besten|хороший
+hoch|adj|höher, am höchsten|высокий
+höflich|adj||вежливый
+inner|adj||внутренний
+jung|adj|jünger, am jüngsten|молодой
+klein|adj||маленький
+lang|adj|länger, am längsten|длинный, долгий
+link|adj||левый
+neu|adj||новый
+nächst|adj||следующий, ближайший
+recht|adj||правый; настоящий, подходящий
+richtig|adj||правильный, настоящий
+schwarz|adj||чёрный
+steif|adj||жёсткий (steifer Hut — котелок)
+verrückt|adj||сумасшедший
+vorig|adj||прошлый, предыдущий
+warm|adj||тёплый
+weiß|adj||белый
+winkend|adj||машущий
+ähnlich|adj||похожий
+angenehm|adj||приятный (Sehr angenehm — очень приятно)
+anständig|adj||приличный; прилично
+böse|adj||злой; сердитый (böse sein — сердиться)
+dicht|adj|dichter|плотный, густой; вплотную
+dumm|adj||глупый
+egal|adj||всё равно
+eilig|adj||спешный (es eilig haben — спешить)
+einfach|adj||простой; просто
+ernst|adj||серьёзный
+fertig|adj||готовый (fertig werden — закончить)
+faul|adj||ленивый
+feig|adj||трусливый
+frech|adj||дерзкий
+frei|adj||свободный
+froh|adj||радостный, довольный
+früh|adj|früher, am frühesten|ранний; рано
+gemütlich|adj||уютный; неторопливо
+genau|adj||точный
+gesund|adj|gesünder, am gesündesten|здоровый
+heiß|adj||горячий
+hell|adj||светлый
+hübsch|adj||милый, красивый
+krank|adj||больной
+kurz|adj|kürzer, am kürzesten|короткий; незадолго
+langsam|adj||медленный
+leer|adj||пустой
+lieb|adj|lieber, am liebsten|милый, любимый (lieb haben — любить)
+müde|adj||усталый
+nett|adj||милый, любезный
+ordentlich|adj||аккуратный; как следует
+prachtvoll|adj||великолепный (ирон.)
+rasch|adj||быстрый
+ratlos|adj||растерянный
+sauber|adj||чистый
+schlimm|adj|schlimmer, am schlimmsten|плохой, скверный
+schnell|adj||быстрый
+schwer|adj||тяжёлый, трудный
+schön|adj||красивый; хорошо
+sicher|adj||уверенный; наверняка
+spät|adj|später, am spätesten|поздний; поздно
+stolz|adj||гордый
+tief|adj||глубокий
+traurig|adj||грустный
+unfair|adj||нечестный
+unglücklich|adj||несчастный
+unhöflich|adj||невежливый
+vorsichtig|adj||осторожный
+wahr|adj||правдивый (nicht wahr? — не так ли?)
+wahrhaftig|adj||поистине, действительно
+weit|adj||далёкий; далеко
+zufrieden|adj||довольный
+überzeugt|adj||убеждённый; уверенно
+übrig|adj||оставшийся (übrig bleiben — оставаться)
+entsetzt|adj||в ужасе
+erschrocken|adj||испуганный
+mechanisch|adj||механический; машинально
+Neustädter|adj||нойштадтский (из Нойштадта)
+blechern|adj||жестяной
+rechte|adj||правый
+# НАРЕЧИЯ
+aber|adv||же, ведь (усилит.)
+allein|adv||один, в одиночестве
+also|adv||итак, значит
+anders|adv||иначе
+außen|adv||снаружи
+außerdem|adv||кроме того
+beinahe|adv||почти, чуть не
+besonders|adv||особенно
+bloß|adv||только, лишь; же (усилит.)
+da|adv||там; тут; тогда
+dabei|adv||при этом
+dafür|adv||за это, взамен
+damals|adv||тогда, в то время
+dann|adv||потом, тогда
+darauf|adv||на этом; на то
+davon|adv||от этого; на это (купить)
+davor|adv||перед этим, впереди
+dazu|adv||к тому же; для этого
+denn|adv||же, ведь (в вопросе)
+doch|adv||ведь, же; всё-таки
+dort|adv||там
+draußen|adv||снаружи, на улице
+drittens|adv||в-третьих
+drüben|adv||там, на той стороне
+eben|adv||как раз; просто; только что
+eigentlich|adv||собственно, вообще-то
+einmal|adv||однажды; раз (noch einmal — ещё раз)
+endlich|adv||наконец
+erst|adv||сначала; только (лишь)
+erstens|adv||во-первых
+etwa|adv||примерно; например (etwa am Bahnhof Zoo — например, на вокзале Зоо)
+fast|adv||почти
+fort|adv||прочь, дальше
+freilich|adv||конечно
+gar|adv||совсем (gar nicht — вовсе не)
+genauso|adv||так же
+genug|adv||достаточно
+gerade|adv||как раз; прямо
+gerne|adv||охотно
+gern|adv||охотно
+gestern|adv||вчера
+gewiss|adv||конечно, наверняка
+gleich|adv||сразу; сейчас
+gründlich|adv||основательно, тщательно
+her|adv||сюда (hinter … her — следом за)
+heran|adv||(ближе) к
+heraus|adv||наружу
+herum|adv||вокруг
+heute|adv||сегодня (heute Abend — сегодня вечером)
+heutzutage|adv||в наше время
+hier|adv||здесь
+hin|adv||туда
+hinein|adv||внутрь
+hinterher|adv||потом, после; следом
+hinunter|adv||вниз
+hinzu|adv||к этому, добавочно
+hinüber|adv||туда, на ту сторону
+höchstens|adv||самое большее
+immer|adv||всегда (immer noch — всё ещё)
+inzwischen|adv||тем временем
+jetzt|adv||теперь, сейчас
+kaum|adv||едва, с трудом
+lange|adv||долго
+leid|adv||жаль (es tut mir leid — мне жаль)
+leider|adv||к сожалению
+lieber|adv||лучше, охотнее
+los|adv||(was ist los? — что случилось?; also los! — ну, вперёд!)
+längst|adv||давно
+mal|adv||-ка, разок (разг. усилит.)
+manchmal|adv||иногда
+mehr|adv||больше (nicht mehr — больше не)
+meistens|adv||чаще всего
+mindestens|adv||по меньшей мере
+miteinander|adv||друг с другом
+monatelang|adv||месяцами
+morgen|adv||завтра
+nach|adv||(nach und nach — постепенно)
+nachher|adv||потом, позже
+nachts|adv||ночью
+natürlich|adv||конечно
+noch|adv||ещё
+nun|adv||теперь; ну
+nur|adv||только
+nämlich|adv||а именно; ведь
+oben|adv||наверху
+obenauf|adv||сверху
+oft|adv||часто
+plötzlich|adv||вдруг
+recht|adv||довольно, весьма; как следует
+schließlich|adv||наконец, в конце концов
+schon|adv||уже
+sehr|adv||очень
+selber|adv||сам
+selten|adv||редко
+so|adv||так
+sofort|adv||сразу, немедленно
+sogar|adv||даже
+sonst|adv||иначе; кроме того (sonst noch was? — что-нибудь ещё?)
+sowieso|adv||всё равно, и так
+stundenlang|adv||часами
+trotzdem|adv||тем не менее
+umsonst|adv||напрасно; бесплатно
+ungefähr|adv||примерно
+unten|adv||внизу
+vielleicht|adv||может быть
+vorbei|adv||мимо
+vorher|adv||раньше, заранее
+wann|adv||когда
+warum|adv||почему
+weg|adv||прочь
+weiter|adv||дальше
+wenigstens|adv||по крайней мере
+wie|adv||как
+wieder|adv||снова
+wirklich|adv||действительно
+wo|adv||где
+woher|adv||откуда
+wohl|adv||наверное, пожалуй
+woran|adv||о чём, на чём
+wozu|adv||зачем
+zurück|adv||назад
+zwar|adv||правда, хотя (zwar …, aber — хотя …, но)
+zweitens|adv||во-вторых
+überall|adv||везде
+überhaupt|adv||вообще
+ja|adv||ведь, же; (в повелит.) смотри же
+wahrscheinlich|adv||вероятно
+eigentlich|adv||собственно говоря
+ab|adv||прочь; (ab und zu — иногда)
+an|adv||(усилит. частица)
+bisschen|adv||немного (ein bisschen)
+hoppla|intj||оп-ля!
+auch|adv||тоже, также
+ganz|adv||совсем, вполне; целый
+fest|adv||крепко, твёрдо
+wenig|adv||мало (ein wenig — немного)

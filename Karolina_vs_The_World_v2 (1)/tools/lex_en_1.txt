@@ -1,0 +1,357 @@
+# lemma|pos|forms|перевод   (pos: n v adj adv prep conj pron det num intj part aux prop phr)
+# --- PHRASAL VERBS (verb particle)
+babble off|phr|babbled off|убежать, болтая
+call in|phr|called in|позвать, пригласить (специалиста)
+close up|phr|closed up|закрыть (наглухо)
+come along|phr|came along|пойти вместе; появиться
+come on|phr|came on|давай!; ну же!
+conjure up|phr|conjured up|вызывать в воображении, создавать (как по волшебству)
+find out|phr|found out|выяснить, узнать
+flick on|phr|flicked on|резко включиться (о свете)
+go off|phr|went off, gone off|выключиться; уйти
+go on|phr|went on, gone on|включаться (о свете); продолжаться
+leave behind|phr|left behind|оставлять позади
+leave up|phr|left up|оставить включённым; оставить как есть
+let down|phr|let down|подводить, разочаровывать
+lock up|phr|locked up|запирать (на замок)
+look in|phr|looked in|заглянуть
+look up|phr|looked up|поднять взгляд
+move out|phr|moved out|выехать, съехать
+open up|phr|opened up|открыть (дверь)
+pick up|phr|picked up|поднять, подобрать
+put up|phr|put up|поднять (руку)
+quiet down|phr|quieted down|успокоиться, утихнуть
+send out|phr|sent out|посылать, излучать
+shield off|phr|shielded off|заслонить, прикрыть от
+shut off|phr|shut off|отключать, выключать
+shut up|phr|shut up|замолчать; запереть
+sit down|phr|sat down|садиться
+stay off|phr|stayed off|оставаться выключенным
+stroll off|phr|strolled off|неспешно уйти
+switch off|phr|switched off|выключать
+take out|phr|took out, taken out|убрать, вынести; отключить
+tear down|phr|tore down, torn down|сносить, разрушать
+turn off|phr|turned off|выключать
+watch out|phr|watched out|берегись!; осторожно!
+# --- NOUNS
+accuracy|n||точность
+admiration|n||восхищение
+adult|n|adults|взрослый
+advice|n||совет
+affection|n|affections|привязанность, любовь
+afternoon|n|afternoons|день, послеобеденное время
+agate|n|agates|агат
+air|n||воздух
+airport|n|airports|аэропорт
+angel|n|angels|ангел
+animal|n|animals|животное
+antelope|n|antelope(s)|антилопа
+approach|n|approaches|приближение
+attention|n||внимание
+automaticity|n||автоматизм
+baby|n|babies|детёныш; малыш
+bath|n|baths|ванна
+beast|n|beasts|зверь
+bed|n|beds|кровать
+binocular|n|binoculars|бинокль (binoculars)
+bit|n|bits|кусочек
+blood|n||кровь
+body|n|bodies|тело
+bone|n|bones|кость
+bound|n|bounds|предел, граница (within bounds — в пределах)
+bouquet|n|bouquets|букет; аромат
+box|n|boxes|коробка; щиток
+breakfast|n|breakfasts|завтрак
+breath|n|breaths|дыхание
+brother|n|brothers|брат
+brow|n|brows|лоб
+business|n||дело
+butterfly|n|butterflies|бабочка
+button|n|buttons|кнопка
+candy|n|candies|конфета, леденец
+cap|n|caps|колпачок, шапочка
+carnival|n|carnivals|карнавал, ярмарка с аттракционами
+carpet|n|carpets|ковёр
+case|n|cases|случай
+cat|n|cats|кошка
+ceiling|n|ceilings|потолок
+cemetery|n|cemeteries|кладбище
+center|n|centers|центр, середина
+chair|n|chairs|стул, кресло
+change|n|changes|перемена (for a change — для разнообразия)
+channel|n|channels|канал, русло
+cheek|n|cheeks|щека
+child|n|children|ребёнок
+clawing|n||царапанье когтями
+clearing|n|clearings|поляна
+clock|n|clocks|часы
+closet|n|closets|шкаф; кабинка (air closet — воздушный лифт)
+color|n|colors|цвет
+combination|n|combinations|комбинация, сочетание
+comfort|n||утешение; удобство
+contraption|n|contraptions|приспособление, хитроумный механизм
+corner|n|corners|угол
+couch|n|couches|диван
+country|n|countries|страна; местность
+course|n|courses|курс (of course — конечно)
+cow|n|cows|корова
+cream|n||крем; сливки (ice cream — мороженое)
+creature|n|creatures|существо, тварь
+crystal|n|crystals|хрусталь, кристалл
+cup|n|cups|чашка
+daughter|n|daughters|дочь
+day|n|days|день
+death|n|deaths|смерть
+desire|n|desires|желание
+dimension|n|dimensions|измерение
+dining|n||обед, приём пищи (dining room — столовая)
+dinner|n|dinners|ужин, обед
+dish|n|dishes|тарелка, блюдо
+disobedience|n||непослушание
+distance|n|distances|расстояние, даль
+dog|n|dogs|собака
+dollar|n|dollars|доллар
+door|n|doors|дверь
+doorway|n|doorways|дверной проём
+drop|n|drops|капля
+dust|n||пыль
+edge|n|edges|край
+efficiency|n||эффективность
+egg|n|eggs|яйцо
+emanation|n|emanations|излучение, эманация
+energy|n||энергия
+existence|n||существование
+eye|n|eyes|глаз
+face|n|faces|лицо
+fact|n|facts|факт
+fantasy|n|fantasies|фантазия
+father|n|fathers|отец
+feast|n|feasts|пир, трапеза
+feeding|n||кормёжка
+feeling|n|feelings|чувство; ощущение
+film|n|films|плёнка; фильм
+firefly|n|fireflies|светлячок
+firework|n|fireworks|фейерверк
+flaw|n|flaws|изъян, дефект
+flight|n|flights|полёт
+flock|n|flocks|стая
+floor|n|floors|пол
+flue|n|flues|дымоход; труба (air flue — воздушная шахта)
+food|n||еда
+fool|n|fools|дурак (fool room — дурацкая комната)
+foolishness|n||глупость
+foot|n|feet|нога, ступня; фут (≈ 30 см)
+forest|n|forests|лес
+fountain|n|fountains|фонтан; источник
+fun|n||веселье, удовольствие
+fur|n||мех, шерсть
+furniture|n||мебель
+fuse|n|fuses|предохранитель (fuse box — электрощиток)
+genius|n|geniuses|гений
+giraffe|n|giraffes|жираф
+glade|n|glades|поляна, прогалина
+glass|n||стекло
+grass|n|grasses|трава
+grassland|n|grasslands|травянистая равнина
+hair|n||волосы
+half|n|halves|половина
+hall|n|halls|коридор, холл
+hand|n|hands|рука (кисть)
+handkerchief|n|handkerchiefs|носовой платок
+hatred|n||ненависть
+heart|n|hearts|сердце
+heat|n||жара, тепло
+heater|n|heaters|обогреватель
+helicopter|n|helicopters|вертолёт
+hole|n|holes|яма (water hole — водопой)
+home|n|homes|дом
+homework|n||домашнее задание
+hour|n|hours|час
+house|n|houses|дом
+hunch|n|hunches|предчувствие, догадка
+hysteric|n|hysterics|истерика (in hysterics — в истерике)
+ice|n||лёд (ice cream — мороженое)
+illusion|n|illusions|иллюзия
+inspection|n|inspections|осмотр, проверка
+instinct|n|instincts|инстинкт
+insult|n|insults|оскорбление
+interior|n|interiors|внутренняя часть
+jaunt|n|jaunts|короткая поездка, прогулка
+jaw|n|jaws|челюсть; пасть (jaws)
+joviality|n||весёлость, добродушие
+jumper|n|jumpers|прыгун
+jungle|n|jungles|джунгли
+ketchup|n||кетчуп
+kid|n|kids|ребёнок (разг.)
+kitchen|n|kitchens|кухня
+knob|n|knobs|дверная ручка
+lacer|n|lacers|шнуровальщик (машинка, завязывающая шнурки)
+lamp|n|lamps|лампа
+land|n|lands|страна, земля
+leisure|n||досуг
+life|n|lives|жизнь
+light|n|lights|свет; лампа
+lion|n|lions|лев
+look|n|looks|взгляд (have a look — взглянуть)
+lunch|n|lunches|обед, ланч
+lung|n|lungs|лёгкое
+machine|n|machines|машина, механизм
+machinery|n||механизмы, оборудование
+man|n|men|мужчина, человек
+marble|n|marbles|мрамор
+massager|n|massagers|массажёр
+matter|n|matters|дело, вопрос (matter of fact — по правде говоря)
+meat|n||мясо
+mess|n|messes|беспорядок
+middle|n||середина
+mind|n|minds|ум, разум
+minute|n|minutes|минута
+miracle|n|miracles|чудо
+moment|n|moments|момент, мгновение
+money|n||деньги
+month|n|months|месяц
+moon|n|moons|луна
+morning|n|mornings|утро
+mother|n|mothers|мать
+mountain|n|mountains|гора
+mouth|n|mouths|рот; пасть
+murder|n|murders|убийство
+navel|n|navels|пупок
+neck|n|necks|шея
+nerve|n|nerves|нерв (nerves — нервы)
+neurosis|n|neuroses|невроз
+night|n|nights|ночь
+nightmare|n|nightmares|кошмар
+nodding|n||кивание
+noon|n||полдень
+noontide|n||полдень (поэт.)
+nose|n|noses|нос
+nursemaid|n|nursemaids|няня
+nursery|n|nurseries|детская (комната)
+odor|n|odors|запах
+odorophonic|n|odorophonics|ольфактроника (вымышл.: устройство, создающее запахи)
+order|n||порядок (out of order — неисправен)
+outside|n||внешняя сторона
+ozone|n||озон
+painter|n|painters|художник; рисовальная машина
+paprika|n||паприка, красный перец
+paranoia|n||паранойя
+parent|n|parents|родитель
+parlor|n|parlors|гостиная
+pattern|n|patterns|узор, образец
+paw|n|paws|лапа
+pelt|n|pelts|шкура
+people|n||люди
+peppermint|n||мята (peppermint candy — мятный леденец)
+perspiration|n||пот, испарина
+picnic|n|picnics|пикник
+picture|n|pictures|картина, изображение
+pistol|n|pistols|пистолет
+plastic|n|plastics|пластмасса
+play|n|plays|игра
+price|n|prices|цена
+pride|n||гордость, гордыня
+principle|n|principles|принцип
+promise|n|promises|обещание
+psychologist|n|psychologists|психолог
+reaction|n|reactions|реакция
+reel|n|reels|катушка (rod and reel — удочка)
+release|n|releases|выход, высвобождение
+relish|n||удовольствие, смак
+rest|n||отдых; остальное
+reward|n|rewards|награда
+river|n|rivers|река
+roar|n|roars|рёв, рык
+rock|n|rocks|скала, камень
+rocket|n|rockets|ракета
+rod|n|rods|удочка; стержень
+room|n|rooms|комната
+rut|n|ruts|колея; рутина
+saliva|n||слюна
+scarf|n|scarves|шарф
+scene|n|scenes|сцена; место действия
+scenery|n||пейзаж, обстановка
+scream|n|screams|крик, вопль
+screen|n|screens|экран
+scrubber|n|scrubbers|чистильщик (машинка)
+secrecy|n||скрытность
+sedative|n|sedatives|успокоительное
+shadow|n|shadows|тень
+shiner|n|shiners|чистильщик (обуви)
+shock|n|shocks|шок, потрясение
+shoe|n|shoes|ботинок, туфля
+side|n|sides|сторона
+sight|n||вид; поле зрения (in sight — в поле зрения)
+silence|n||тишина
+singing|n||пение
+sister|n|sisters|сестра
+sky|n|skies|небо
+slumber|n||сон (slumber room — спальня)
+smear|n|smears|пятно, мазок
+smell|n|smells|запах
+sock|n|socks|носок
+sod|n||дёрн
+son|n|sons|сын
+song|n|songs|песня
+sound|n|sounds|звук
+spoor|n||след (зверя)
+stove|n|stoves|плита
+straw|n||солома
+strawberry|n|strawberries|клубника
+study|n|studies|изучение
+summer|n|summers|лето
+sun|n||солнце
+supper|n|suppers|ужин
+sweating|n||пот
+switch|n|switches|выключатель, рубильник
+table|n|tables|стол
+tail|n|tails|хвост
+tampering|n||вмешательство, порча
+tantrum|n|tantrums|истерика, вспышка гнева
+tap|n|taps|постукивание
+tape|n|tapes|плёнка, лента
+tapestry|n|tapestries|гобелен
+tea|n||чай
+tear|n|tears|слеза
+tendency|n|tendencies|склонность, тенденция
+thank|n|thanks|спасибо (thanks)
+thing|n|things|вещь
+thought|n|thoughts|мысль
+threat|n|threats|угроза
+throat|n|throats|горло, глотка
+thump|n|thumps|глухой стук, топот
+tier|n|tiers|завязыватель (shoe tier — машинка для шнурков)
+time|n|times|время; раз
+tip|n|tips|кончик
+today|n||сегодня
+tomorrow|n||завтра
+tooth|n|teeth|зуб
+town|n|towns|город
+treatment|n|treatments|лечение; обращение
+tree|n|trees|дерево
+trip|n|trips|поездка
+trouble|n|troubles|беда, проблема
+twinge|n|twinges|укол, лёгкая боль
+upholstery|n||обивка
+use|n|uses|использование; назначение
+vacation|n|vacations|отпуск, каникулы
+variety|n||разнообразие
+veldt|n|veldts|вельд (южноафриканская степь)
+veldtland|n||земля вельда, степь
+violence|n|violences|насилие, жестокость
+voice|n|voices|голос
+vulture|n|vultures|гриф, стервятник
+wall|n|walls|стена
+wallet|n|wallets|бумажник
+water|n||вода
+way|n|ways|путь; способ
+while|n||некоторое время
+wife|n|wives|жена
+wind|n|winds|ветер
+wonder|n|wonders|чудо; удивление (no wonder — неудивительно)
+world|n|worlds|мир
+year|n|years|год
+yellow|n||жёлтый цвет
+zebra|n|zebras|зебра
+bake|n||жар, печь (bake oven — раскалённая печь)
+oven|n|ovens|печь, духовка

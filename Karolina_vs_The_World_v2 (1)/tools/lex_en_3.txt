@@ -1,0 +1,256 @@
+# --- ADJECTIVES
+abrupt|adj||резкий, внезапный
+afraid|adj||испуганный (be afraid — бояться)
+african|adj||африканский
+automatic|adj||автоматический
+awake|adj||бодрствующий, не спящий
+awful|adj||ужасный
+bad|adj|worse, worst|плохой
+baked|adj||раскалённый, выжженный
+beautiful|adj||красивый
+blank|adj||пустой, чистый (без изображения)
+bloody|adj||окровавленный
+blue|adj||синий, голубой
+bright|adj||яркий
+brown|adj||коричневый, бурый
+busy|adj||занятой; деловитый
+carefree|adj||беззаботный
+clinical|adj||клинический; беспристрастный
+colorful|adj||красочный
+cool|adj||прохладный; холодный (о отношении)
+cruel|adj||жестокий
+crystalline|adj||кристальный, прозрачный
+damn|adj||проклятый, чёртов
+damned|adj||проклятый, чёртов
+dark|adj||тёмный
+dead|adj||мёртвый
+dear|adj||дорогой, милый
+deep|adj||глубокий
+delightful|adj||восхитительный
+destructive|adj||разрушительный
+different|adj||другой, иной
+difficult|adj||трудный
+dimensional|adj||объёмный (three-dimensional — трёхмерный)
+distant|adj||далёкий
+dreadful|adj||ужасный
+dripping|adj||капающий, мокрый
+dry|adj||сухой
+dusty|adj||пыльный
+electronic|adj||электронный
+empty|adj||пустой
+enough|adj||достаточный
+exquisite|adj||изысканный
+eyed|adj||-глазый (watery-eyed — со слезами на глазах)
+false|adj||фальшивый, притворный
+familiar|adj||знакомый
+faraway|adj||далёкий
+few|adj||немногие (a few — несколько)
+filthy|adj||мерзкий, грязный
+final|adj||последний, окончательный
+foreign|adj||иностранный, чужой
+framed|adj||в рамке
+frantic|adj||отчаянный, лихорадочный
+free|adj||свободный
+french|adj||французский
+front|adj||передний (front door — входная дверь)
+full|adj||полный; сытый
+fun|adj||весёлый
+glad|adj||довольный (be glad — радоваться)
+good|adj|better, best|хороший
+grassy|adj||травянистый
+great|adj||огромный; великий
+green|adj||зелёный
+gymnastic|adj||гимнастический
+healthful|adj||полезный для здоровья
+heated|adj||разгорячённый, нагретый
+hidden|adj||скрытый
+high|adj||высокий
+honest|adj||честный
+horrid|adj||ужасный, противный
+hot|adj||жаркий, горячий
+huge|adj||огромный
+important|adj||важный
+insufferable|adj||невыносимый
+last|adj||последний; прошлый
+late|adj||поздний
+little|adj|less, least|маленький
+live|adj||живой
+lively|adj||живой, оживлённый
+long|adj||длинный, долгий
+lovely|adj||прелестный, чудесный
+low|adj||низкий
+many|adj|more, most|многие, много
+mechanical|adj||механический
+mental|adj||мысленный, психический
+mistaken|adj||ошибающийся (be mistaken — ошибаться)
+most|adj||большинство
+much|adj|more, most|много
+mysterious|adj||таинственный
+nervous|adj||нервный
+neurotic|adj||невротический
+new|adj||новый
+next|adj||следующий
+old|adj||старый
+only|adj||единственный
+open|adj||открытый
+original|adj||первоначальный
+other|adj||другой
+own|adj||собственный
+past|adj||прошлый
+pebble|adj||галька, камешек
+peculiar|adj||странный, необычный
+poor|adj||бедный
+preoccupied|adj||погружённый в мысли
+purple|adj||пурпурный, лиловый
+quick|adj||быстрый
+real|adj||настоящий, реальный
+reasonable|adj||разумный
+red|adj||красный
+remarkable|adj||замечательный
+ridiculous|adj||нелепый, смешной
+right|adj||правильный; правый
+rigid|adj||застывший, окаменевший
+rusty|adj||ржавый
+shady|adj||тенистый
+silent|adj||безмолвный, тихий
+slight|adj||лёгкий, незначительный
+small|adj||маленький
+soft|adj||мягкий, тихий
+sorry|adj||сожалеющий (sorry — извини)
+soundproofed|adj||звуконепроницаемый
+special|adj||особый
+spoiled|adj||избалованный
+stiff|adj||напряжённый, жёсткий
+strong|adj||сильный
+superreactionary|adj||сверхреактивный (вымышл. техн. термин)
+supersensitive|adj||сверхчувствительный
+sure|adj||уверенный
+sweet|adj||милый; сладкий
+telepathic|adj||телепатический
+tense|adj||напряжённый
+terrible|adj||ужасный
+thick|adj||густой
+tight|adj||плотный, крепкий
+unnecessary|adj||ненужный
+upturned|adj||поднятый кверху
+usual|adj||обычный
+vague|adj||смутный
+warm|adj||тёплый
+watery|adj||водянистый, слезящийся
+wet|adj||мокрый
+whole|adj||целый, весь
+wise|adj||мудрый; умный
+wrong|adj||неправильный (what's wrong — что не так)
+yellow|adj||жёлтый
+young|adj||молодой
+papery|adj||бумажный, шуршащий
+silent|adj||безмолвный
+# --- ADVERBS
+abruptly|adv||внезапно, резко
+abstractedly|adv||рассеянно
+absurdly|adv||нелепо
+again|adv||снова
+ago|adv||назад (о времени)
+ahead|adv||впереди
+all|adv||совсем, полностью
+almost|adv||почти
+alone|adv||одни, в одиночестве
+any|adv||сколько-нибудь (any more — больше)
+anywhere|adv||куда-нибудь, где-нибудь
+around|adv||вокруг
+as|adv||так же, как
+away|adv||прочь
+awfully|adv||ужасно, очень
+back|adv||назад, обратно
+before|adv||раньше
+breathlessly|adv||запыхавшись
+certainly|adv||конечно, несомненно
+clearly|adv||ясно
+coldly|adv||холодно
+constantly|adv||постоянно
+decidedly|adv||явно, решительно
+deeply|adv||глубоко
+directly|adv||сейчас же, скоро
+downstairs|adv||внизу, вниз
+dryly|adv||сухо
+efficiently|adv||эффективно
+either|adv||тоже (в отрицании)
+else|adv||ещё, иначе
+enough|adv||достаточно
+even|adv||даже
+ever|adv||когда-либо (ever since — с тех пор)
+exactly|adv||точно
+far|adv||далеко
+feverishly|adv||лихорадочно
+forever|adv||навсегда
+forward|adv||вперёд
+funny|adv||странно (act funny — вести себя странно)
+hard|adv||усердно, сильно
+hardly|adv||едва ли
+here|adv||здесь, сюда
+high|adv||высоко
+however|adv||однако
+immediately|adv||немедленно
+inside|adv||внутри
+instead|adv||вместо этого
+instinctively|adv||инстинктивно
+just|adv||только что; просто; как раз
+late|adv||поздно
+lately|adv||в последнее время
+later|adv||позже
+little|adv||мало, немного
+long|adv||долго
+maybe|adv||может быть
+more|adv||больше, более
+much|adv||гораздо, очень
+never|adv||никогда
+nevertheless|adv||тем не менее
+now|adv||сейчас, теперь
+nowhere|adv||нигде
+occasionally|adv||иногда
+often|adv||часто
+on|adv||дальше; включено
+off|adv||прочь; выключено
+only|adv||только
+outside|adv||снаружи
+over|adv||там; через
+peculiarly|adv||странно, необычно
+perhaps|adv||возможно
+presently|adv||вскоре
+quickly|adv||быстро
+real|adv||по-настоящему (разг.)
+really|adv||действительно
+reluctantly|adv||неохотно
+right|adv||прямо
+similarly|adv||точно так же
+simply|adv||просто
+slowly|adv||медленно
+so|adv||так
+softly|adv||мягко, тихо
+sometime|adv||когда-нибудь
+sometimes|adv||иногда
+somewhere|adv||где-то
+soon|adv||скоро
+sort|adv||вроде, как бы (sort of)
+startlingly|adv||поразительно
+steadily|adv||не переставая
+still|adv||всё ещё
+suddenly|adv||вдруг
+tastelessly|adv||без вкуса, безвкусно
+that|adv||настолько
+then|adv||тогда, потом
+there|adv||там, туда
+together|adv||вместе
+too|adv||слишком; тоже
+upstairs|adv||наверх, наверху
+very|adv||очень
+well|adv||хорошо
+course|adv||конечно (of course)
+of|adv||(в of course — конечно)
+about|adv||около, примерно
+above|adv||наверху
+across|adv||в ширину; поперёк
+at|adv||(в at last — наконец)
+before|adv||раньше
+up|adv||вверх
+down|adv||вниз

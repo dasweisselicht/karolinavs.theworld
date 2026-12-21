@@ -1,0 +1,50 @@
+# --- words of graded versions
+always|adv||всегда
+big|adj|bigger, biggest|большой
+bird|n|birds|птица
+cook|v||готовить (еду)
+dangerous|adj||опасный
+family|n|families|семья
+girl|n|girls|девочка, девушка
+herself|pron||себя, сама
+lot|n|lots|много (a lot — много)
+love|v||любить
+modern|adj||современный
+place|n|places|место
+please|intj||пожалуйста
+shout|v||кричать
+tired|adj||уставший
+worried|adj||обеспокоенный, встревоженный
+agree|v|agreed|соглашаться
+angry|adj||сердитый
+arrive|v||прибывать, приезжать
+automatically|adv||автоматически
+calmly|adv||спокойно
+carefully|adv||внимательно, осторожно
+cold|adj||холодный
+disappear|v||исчезать
+evening|n|evenings|вечер
+expensive|adj||дорогой (по цене)
+husband|n|husbands|муж
+keep|v|kept, kept|хранить; продолжать (keep secrets — иметь секреты)
+offer|v||предлагать
+part|n|parts|часть
+refuse|v||отказываться
+regret|v|regretted|сожалеть
+secret|n|secrets|секрет, тайна
+serve|v||подавать (еду)
+stop|v|stopped|останавливать(ся), прекращать
+strange|adj||странный
+suggest|v||предлагать
+tightly|adv||плотно, крепко
+useless|adj||бесполезный, ненужный
+book|n|books|книга
+large|adj|larger, largest|большой
+lead|v|led, led|вести
+map|n|maps|карта
+page|n|pages|страница
+rain|n||дождь (rain-bright — блестящий от дождя)
+story|n|stories|история, рассказ
+street|n|streets|улица
+word|n|words|слово
+country|n|countries|страна

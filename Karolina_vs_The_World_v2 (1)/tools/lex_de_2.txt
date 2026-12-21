@@ -1,0 +1,225 @@
+# ГЛАГОЛЫ (forms: 3 л. ед. ч. наст. вр., Präteritum, Partizip II — для сильных/неправильных)
+abgeben|v|gibt ab, gab ab, abgegeben|сдавать, отдавать
+abholen|v||забирать, встречать (на вокзале)
+abkratzen|v||соскребать
+abnehmen|v|nimmt ab, nahm ab, abgenommen|снимать (шляпу)
+abstehen|v|steht ab, stand ab, abgestanden|торчать, оттопыриваться (об ушах)
+anfangen|v|fängt an, fing an, angefangen|начинать
+ankommen|v|kommt an, kam an, angekommen|прибывать
+ansehen|v|sieht an, sah an, angesehen|смотреть на, рассматривать
+antworten|v||отвечать
+anziehen|v|zieht an, zog an, angezogen|надевать
+arbeiten|v||работать
+aufbehalten|v|behält auf, behielt auf, aufbehalten|не снимать (шляпу)
+aufbinden|v|bindet auf, band auf, aufgebunden|подвязывать, распускать (о причёске)
+aufhängen|v||вешать
+aufpassen|v||быть внимательным, присматривать
+aufstehen|v|steht auf, stand auf, aufgestanden|вставать
+aufwachen|v||просыпаться
+ausgehen|v|geht aus, ging aus, ausgegangen|выходить (в город), уходить
+aussehen|v|sieht aus, sah aus, ausgesehen|выглядеть
+aussteigen|v|steigt aus, stieg aus, ausgestiegen|выходить (из транспорта)
+ausziehen|v|zieht aus, zog aus, ausgezogen|снимать (одежду, обувь)
+befühlen|v||ощупывать
+beginnen|v|beginnt, begann, begonnen|начинать
+begreifen|v|begreift, begriff, begriffen|понимать, постигать
+behalten|v|behält, behielt, behalten|оставлять себе, сохранять
+bekommen|v|bekommt, bekam, bekommen|получать
+bemerken|v||замечать; заметить (сказать)
+benehmen|v|benimmt sich, benahm sich, benommen|вести себя (sich benehmen)
+beruhigen|v||успокаивать (beruhigt — успокоенный)
+beschreiben|v|beschreibt, beschrieb, beschrieben|описывать
+bestehlen|v|bestiehlt, bestahl, bestohlen|обокрасть
+betrachten|v||рассматривать
+beugen|v||наклонять (sich beugen — наклониться)
+bezahlen|v||платить, оплачивать
+biegen|v|biegt, bog, gebogen|сворачивать; гнуть
+bleiben|v|bleibt, blieb, geblieben|оставаться
+blicken|v||смотреть, взглянуть
+bluten|v||кровоточить
+boxen|v||боксировать
+brauchen|v||нуждаться
+bringen|v|bringt, brachte, gebracht|приносить
+dazwischenkommen|v|kommt dazwischen, kam dazwischen, dazwischengekommen|вмешаться, помешать
+denken|v|denkt, dachte, gedacht|думать
+drehen|v||вращать, поворачивать (sich drehen — вращаться)
+drücken|v||жать, давить
+einladen|v|lädt ein, lud ein, eingeladen|приглашать
+einschlafen|v|schläft ein, schlief ein, eingeschlafen|засыпать
+einsteigen|v|steigt ein, stieg ein, eingestiegen|садиться (в транспорт)
+einwickeln|v||заворачивать
+entschließen|v|entschließt sich, entschloss sich, entschlossen|решаться (sich entschließen)
+erblicken|v||увидеть, заметить
+erfinden|v|erfindet, erfand, erfunden|изобретать
+erhalten|v|erhält, erhielt, erhalten|получать
+erklären|v||объяснять
+erkundigen|v||осведомляться, справляться (sich erkundigen)
+erleichtern|v||облегчать (erleichtert — с облегчением)
+erschießen|v|erschießt, erschoss, erschossen|застрелить
+erschrecken|v|erschrickt, erschrak, erschrocken|испугаться
+erzählen|v||рассказывать
+essen|v|isst, aß, gegessen|есть, кушать
+fahren|v|fährt, fuhr, gefahren|ехать
+fallen|v|fällt, fiel, gefallen|падать
+fantasieren|v||фантазировать; бредить
+fassen|v||хватать, браться (sich ein Herz fassen — набраться смелости)
+fehlen|v||недоставать, не хватать
+festbinden|v|bindet fest, band fest, festgebunden|привязывать
+festsitzen|v|sitzt fest, saß fest, festgesessen|быть крепко прикреплённым
+finden|v|findet, fand, gefunden|находить
+fliegen|v|fliegt, flog, geflogen|летать (die Türen flogen auf — двери распахнулись)
+flüstern|v||шептать
+fortgehen|v|geht fort, ging fort, fortgegangen|уходить; продолжаться
+fragen|v||спрашивать
+frisieren|v||причёсывать, делать причёску
+futtern|v||уплетать, есть (разг.)
+fügen|v||добавлять (hinzufügen); sich fügen — подчиняться
+geben|v|gibt, gab, gegeben|давать (es gibt — есть, имеется)
+gefallen|v|gefällt, gefiel, gefallen|нравиться
+gehen|v|geht, ging, gegangen|идти (es geht — ничего, терпимо)
+gehören|v||принадлежать
+gießen|v|gießt, goss, gegossen|лить
+greifen|v|greift, griff, gegriffen|хватать; лезть (в карман)
+grüßen|v||приветствовать, передавать привет
+halten|v|hält, hielt, gehalten|держать; останавливаться
+hängen|v|hängt, hing, gehangen|висеть
+heben|v|hebt, hob, gehoben|поднимать
+heimfahren|v|fährt heim, fuhr heim, heimgefahren|ехать домой
+heißen|v|heißt, hieß, geheißen|называться, зваться
+helfen|v|hilft, half, geholfen|помогать
+herrschen|v||господствовать, царить
+herumlaufen|v|läuft herum, lief herum, herumgelaufen|бегать вокруг, ходить туда-сюда
+hinfahren|v|fährt hin, fuhr hin, hingefahren|ехать туда
+hintun|v|tut hin, tat hin, hingetan|девать, класть (куда-то)
+holen|v||забирать, доставать
+hören|v||слышать; слушать
+kaufen|v||покупать
+kennen|v|kennt, kannte, gekannt|знать (быть знакомым)
+klappen|v||хлопать; (es klappt — получается)
+klettern|v||лезть, карабкаться
+klopfen|v||стучать
+kneifen|v|kneift, kniff, gekniffen|щипать
+knistern|v||шуршать, хрустеть
+knurren|v||ворчать, рычать
+kochen|v||варить, готовить
+kommen|v|kommt, kam, gekommen|приходить, приезжать
+kosten|v||стоить
+kriegen|v||получать; поймать (разг.)
+lachen|v||смеяться
+lassen|v|lässt, ließ, gelassen|оставлять; позволять; велеть
+laufen|v|läuft, lief, gelaufen|бежать; идти
+leben|v||жить
+legen|v||класть
+lehnen|v||прислоняться, опираться
+lesen|v|liest, las, gelesen|читать
+lieben|v||любить
+liegen|v|liegt, lag, gelegen|лежать
+losgehen|v|geht los, ging los, losgegangen|начинаться; отправляться
+lächeln|v||улыбаться
+machen|v||делать
+meinen|v||считать, полагать; сказать
+melden|v||сообщать, заявлять
+mitfahren|v|fährt mit, fuhr mit, mitgefahren|ехать вместе
+nachdenken|v|denkt nach, dachte nach, nachgedacht|размышлять
+nehmen|v|nimmt, nahm, genommen|брать
+nicken|v||кивать
+niesen|v||чихать
+nützen|v||помогать, приносить пользу
+packen|v||упаковывать, укладывать
+passen|v||подходить (aufpassen — следить)
+passieren|v||случаться
+pressen|v||сжимать (die Tränen zurückpressen — сдерживать слёзы)
+rechnen|v||считать (в уме)
+reden|v||говорить, разговаривать
+reichen|v||протягивать; хватать
+rennen|v|rennt, rannte, gerannt|бежать, мчаться
+rucken|v||дёргаться, трогаться рывком
+rufen|v|ruft, rief, gerufen|кричать, звать
+rühren|v||шевелить (sich rühren — шевелиться)
+sagen|v||говорить, сказать
+saubermachen|v||чистить, приводить в порядок
+schauen|v||смотреть
+scheinen|v|scheint, schien, geschienen|казаться; светить
+schenken|v||дарить
+schicken|v||посылать
+schieben|v|schiebt, schob, geschoben|двигать, засовывать
+schießen|v|schießt, schoss, geschossen|стрелять
+schlafen|v|schläft, schlief, geschlafen|спать
+schleppen|v||тащить
+schnarchen|v||храпеть
+schreiben|v|schreibt, schrieb, geschrieben|писать
+schütteln|v||трясти (den Kopf schütteln — качать головой)
+sehen|v|sieht, sah, gesehen|видеть
+setzen|v||сажать, ставить (sich setzen — садиться)
+sitzen|v|sitzt, saß, gesessen|сидеть
+sparen|v||копить, экономить
+spazieren|v||прогуливаться, шествовать
+starren|v||пристально смотреть
+staunen|v||удивляться
+stecken|v||засовывать; находиться
+stehen|v|steht, stand, gestanden|стоять (das stand fest — это было ясно)
+stehlen|v|stiehlt, stahl, gestohlen|красть
+steigen|v|steigt, stieg, gestiegen|подниматься; садиться (в поезд)
+stimmen|v||быть верным (es stimmt — верно)
+stoßen|v|stößt, stieß, gestoßen|толкать; натолкнуться
+suchen|v||искать
+tragen|v|trägt, trug, getragen|нести; носить
+transportieren|v||перевозить, транспортировать
+treffen|v|trifft, traf, getroffen|встречать (sich treffen — встречаться)
+treten|v|tritt, trat, getreten|ступать, входить
+trinken|v|trinkt, trank, getrunken|пить
+tun|v|tut, tat, getan|делать (tut mir leid — мне жаль)
+unterhalten|v|unterhält sich, unterhielt sich, unterhalten|беседовать (sich unterhalten)
+verdienen|v||зарабатывать
+vergessen|v|vergisst, vergaß, vergessen|забывать
+verkommen|v|verkommt, verkam, verkommen|приходить в упадок
+verlieren|v|verliert, verlor, verloren|терять
+verschreiben|v|verschreibt, verschrieb, verschrieben|выписывать (лекарство)
+verschwinden|v|verschwindet, verschwand, verschwunden|исчезать
+verstehen|v|versteht, verstand, verstanden|понимать
+versuchen|v||пытаться
+verteilen|v||распределять
+vorbeifahren|v|fährt vorbei, fuhr vorbei, vorbeigefahren|проезжать мимо
+vorstellen|v||представлять (sich etwas vorstellen — представить себе)
+vorüberdrehen|v||проворачиваться мимо (sich vorüberdrehen)
+wagen|v||осмеливаться
+wandern|v||бродить; проплывать мимо
+warten|v||ждать
+waschen|v|wäscht, wusch, gewaschen|мыть
+wegfliegen|v|fliegt weg, flog weg, weggeflogen|улетать
+weinen|v||плакать
+weiterfahren|v|fährt weiter, fuhr weiter, weitergefahren|ехать дальше
+wickeln|v||заворачивать
+winken|v||махать (рукой)
+werfen|v|wirft, warf, geworfen|бросать
+wischen|v||вытирать, протирать
+wissen|v|weiß, wusste, gewusst|знать
+wohnen|v||жить, проживать
+zeigen|v||показывать
+ziehen|v|zieht, zog, gezogen|тянуть; надевать; дёргать
+zittern|v||дрожать
+zusteigen|v|steigt zu, stieg zu, zugestiegen|подсаживаться (в поезд по пути)
+zurückdenken|v|denkt zurück, dachte zurück, zurückgedacht|вспоминать
+zurückkommen|v|kommt zurück, kam zurück, zurückgekommen|возвращаться
+zurückpressen|v||сдерживать (слёзы)
+zurückzahlen|v||возвращать (деньги)
+zwingen|v|zwingt, zwang, gezwungen|заставлять
+zählen|v||считать
+überlegen|v||обдумывать, соображать
+erleben|v||переживать, испытывать
+vorkommen|v|kommt vor, kam vor, vorgekommen|казаться; случаться
+# ВСПОМОГАТЕЛЬНЫЕ И МОДАЛЬНЫЕ
+sein|aux|ist, war, ist gewesen|быть (вспомогательный — перфект)
+haben|aux|hat, hatte, gehabt|вспомогательный глагол (иметь — перфект)
+werden|aux|wird, wurde, ist geworden|вспомогательный: будущее время, пассив; würde — бы
+können|aux|kann, konnte, gekonnt|мочь, уметь
+müssen|aux|muss, musste, gemusst|быть должным, приходиться
+dürfen|aux|darf, durfte, gedurft|сметь, иметь право
+sollen|aux|soll, sollte, gesollt|быть должным (по чужой воле); следует
+wollen|aux|will, wollte, gewollt|хотеть
+mögen|aux|mag, mochte, gemocht|любить, хотеть; möchte — хотел бы
+sein|v|ist, war, ist gewesen|быть; находиться
+haben|v|hat, hatte, gehabt|иметь
+werden|v|wird, wurde, ist geworden|становиться
+mögen|v|mag, mochte, gemocht|нравиться, любить
+können|v|kann, konnte, gekonnt|мочь, уметь

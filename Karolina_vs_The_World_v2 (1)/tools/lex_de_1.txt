@@ -1,0 +1,258 @@
+# lemma|pos|forms|перевод — НЕМЕЦКИЙ (Kästner). Существительные: лемма с артиклем, forms = мн. ч.
+der Abend|n|die Abende|вечер
+das Abteil|n|die Abteile|купе, отделение вагона
+die Adresse|n|die Adressen|адрес
+die Ahnung|n|die Ahnungen|понятие, представление (keine Ahnung — понятия не иметь)
+die Angst|n|die Ängste|страх
+die Ansicht|n|die Ansichten|мнение, взгляд
+der Anzug|n|die Anzüge|костюм
+das Anzugfutter|n|—|подкладка костюма
+der Arm|n|die Arme|рука (от плеча до кисти)
+der Augenblick|n|die Augenblicke|мгновение, миг
+der Ausgang|n|die Ausgänge|выход
+das Auto|n|die Autos|автомобиль
+die Bahn|n|die Bahnen|железная дорога; трамвай, поезд
+der Bahnhof|n|die Bahnhöfe|вокзал
+der Bahnhofsplatz|n|die Bahnhofsplätze|привокзальная площадь
+der Bahnsteig|n|die Bahnsteige|перрон, платформа
+die Bahnsteigkarte|n|die Bahnsteigkarten|перронный билет
+die Bange|n|—|страх (nur keine Bange — не бойся)
+die Bank|n|die Banken / die Bänke|банк; скамья (auf die Bank — в банк; von der Bank — со скамьи)
+der Bauer|n|die Bauern|крестьянин
+der Baum|n|die Bäume|дерево
+das Bein|n|die Beine|нога
+der Berg|n|die Berge|гора (über alle Berge — ищи-свищи, далеко)
+das Bett|n|die Betten|кровать
+die Bewegung|n|die Bewegungen|движение
+das Bisschen|n|—|немного, чуточку (ein bisschen)
+der Blechkasten|n|die Blechkästen|жестяная коробка
+die Blume|n|die Blumen|цветок
+der Blumenkiosk|n|die Blumenkioske|цветочный киоск
+das Blut|n|—|кровь
+der Boden|n|die Böden|пол; земля
+der Briefumschlag|n|die Briefumschläge|конверт
+die Brusttasche|n|die Brusttaschen|нагрудный карман
+das Buch|n|die Bücher|книга
+der Bummelzug|n|die Bummelzüge|медленный пассажирский поезд («тихоход»)
+das Dach|n|die Dächer|крыша
+die Dame|n|die Damen|дама
+der Dampfhammer|n|die Dampfhämmer|паровой молот
+der Dank|n|—|благодарность (Gott sei Dank — слава Богу)
+der Dieb|n|die Diebe|вор
+der Diebstahl|n|die Diebstähle|кража
+das Dienstabteil|n|die Dienstabteile|служебное купе
+der Doktor|n|die Doktoren|врач, доктор
+die Ecke|n|die Ecken|угол
+die Eisenbahn|n|die Eisenbahnen|железная дорога; поезд
+der Eisenbahnfahrplan|n|die Eisenbahnfahrpläne|расписание поездов
+die Elektrizität|n|—|электричество
+das Essen|n|—|еда; обед
+die Fabrik|n|die Fabriken|фабрика
+der Fahrgast|n|die Fahrgäste|пассажир
+die Fahrkarte|n|die Fahrkarten|билет (на проезд)
+die Falte|n|die Falten|складка; морщина
+der Feiertag|n|die Feiertage|праздник, праздничный день
+das Feld|n|die Felder|поле
+das Fenster|n|die Fenster|окно
+die Fensterscheibe|n|die Fensterscheiben|оконное стекло
+die Ferien|n|(только мн. ч.)|каникулы
+die Flasche|n|die Flaschen|бутылка, флакон
+die Frage|n|die Fragen|вопрос
+die Frau|n|die Frauen|женщина; госпожа (обращение)
+die Freude|n|die Freuden|радость
+der Freund|n|die Freunde|друг
+die Frisur|n|die Frisuren|причёска
+das Fräulein|n|die Fräulein|барышня; фройляйн (обращение к незамужней)
+das Futter|n|—|подкладка (одежды)
+der Fuß|n|die Füße|нога, ступня
+der Fußboden|n|die Fußböden|пол
+der Garten|n|die Gärten|сад
+der Gasmann|n|die Gasmänner|служащий газовой службы (снимает показания)
+die Gasrechnung|n|die Gasrechnungen|счёт за газ
+der Gedanke|n|die Gedanken|мысль
+das Gehirn|n|die Gehirne|мозг
+das Geld|n|die Gelder|деньги
+das Gepäcknetz|n|die Gepäcknetze|багажная сетка (полка)
+der Gepäckträger|n|die Gepäckträger|носильщик
+die Geschichte|n|die Geschichten|история; рассказ
+die Geschichtsstunde|n|die Geschichtsstunden|урок истории
+das Gesicht|n|die Gesichter|лицо
+der Gott|n|die Götter|Бог (Gott sei Dank — слава Богу)
+die Grammofonplatte|n|die Grammofonplatten|граммофонная пластинка
+die Großmutter|n|die Großmütter|бабушка
+das Haar|n|die Haare|волосы
+das Halbschwergewicht|n|—|полутяжёлый вес (в боксе)
+der Hals|n|die Hälse|шея; горло
+die Haltestelle|n|die Haltestellen|остановка
+die Hand|n|die Hände|рука (кисть)
+das Haus|n|die Häuser|дом (nach Hause — домой; zu Hause — дома)
+die Hausnummer|n|die Hausnummern|номер дома
+das Hemd|n|die Hemden|рубашка
+der Herr|n|die Herren|господин; мужчина
+die Herrschaft|n|die Herrschaften|господа (обращение: meine Herrschaften)
+das Herz|n|die Herzen|сердце
+der Himmel|n|die Himmel|небо (Himmel! — Боже!)
+der Hundertmarkschein|n|die Hundertmarkscheine|купюра в сто марок
+der Hut|n|die Hüte|шляпа (steifer Hut — котелок)
+das Hütchen|n|die Hütchen|шляпка (уменьш.)
+die Jacke|n|die Jacken|куртка; пиджак
+der Jackenaufschlag|n|die Jackenaufschläge|лацкан пиджака
+die Jackentasche|n|die Jackentaschen|карман пиджака
+das Jackett|n|die Jacketts|пиджак
+die Jugend|n|—|юность, молодость
+der Junge|n|die Jungen|мальчик
+die Kamillenseife|n|—|ромашковое (жидкое) мыло
+die Karte|n|die Karten|открытка; карта; билет
+der Kerl|n|die Kerle|парень, тип (разг.)
+das Kind|n|die Kinder|ребёнок
+die Kiste|n|die Kisten|ящик
+die Kleidung|n|—|одежда
+das Knie|n|die Knie|колено
+das Knopfzählen|n|—|подсчёт пуговиц
+der Knopf|n|die Knöpfe|пуговица
+der Koffer|n|die Koffer|чемодан
+die Kohle|n|die Kohlen|уголь
+der Kopf|n|die Köpfe|голова
+der Krug|n|die Krüge|кувшин
+die Kuh|n|die Kühe|корова
+das Kupee|n|die Kupees|купе (старое написание Coupé)
+der Kuss|n|die Küsse|поцелуй
+das Kuvert|n|die Kuverts|конверт
+die Küche|n|die Küchen|кухня
+die Leute|n|(только мн. ч.)|люди
+das Lob|n|—|похвала
+die Lokomotive|n|die Lokomotiven|локомотив, паровоз
+die Luft|n|—|воздух
+die Lust|n|—|желание, охота (keine Lust — нет желания)
+der Magistrat|n|die Magistrate|городское управление, магистрат
+die Makkaroni|n|(мн. ч.)|макароны
+das Mal|n|die Male|раз (voriges Mal — в прошлый раз)
+der Mann|n|die Männer|мужчина; муж
+die Mark|n|—|марка (денежная единица)
+das Medikament|n|die Medikamente|лекарство
+der Mensch|n|die Menschen|человек
+die Menschenmenge|n|die Menschenmengen|толпа
+die Miete|n|die Mieten|квартплата, аренда
+die Million|n|die Millionen|миллион
+die Minute|n|die Minuten|минута
+der Mitreisende|n|die Mitreisenden|попутчик
+der Mittag|n|die Mittage|полдень
+der Mund|n|die Münder|рот
+der Musterknabe|n|die Musterknaben|примерный мальчик, пай-мальчик
+das Muttchen|n|—|мамочка (ласк.)
+die Mutter|n|die Mütter|мать
+der Mörder|n|die Mörder|убийца
+die Mütze|n|die Mützen|шапка, фуражка
+der Nachbar|n|die Nachbarn|сосед
+der Nachmittag|n|die Nachmittage|вторая половина дня
+die Nadel|n|die Nadeln|игла; булавка
+der Name|n|die Namen|имя; фамилия
+die Nase|n|die Nasen|нос
+die Notbremse|n|die Notbremsen|стоп-кран
+das Ohr|n|die Ohren|ухо
+die Ordnung|n|—|порядок (in Ordnung — в порядке)
+das Ostern|n|—|Пасха (zu Ostern — на Пасху)
+das Papier|n|die Papiere|бумага
+das Papiergewicht|n|—|«бумажный» (сверхлёгкий) вес — шутка в духе боксёрских категорий
+die Peitsche|n|die Peitschen|кнут
+der Personenzug|n|die Personenzüge|пассажирский поезд
+das Pfand|n|die Pfänder|залог
+der Pfennig|n|die Pfennige|пфенниг (1/100 марки)
+das Pferd|n|die Pferde|лошадь
+die Pferdebahn|n|die Pferdebahnen|конка (конный трамвай)
+das Pfund|n|die Pfunde|фунт (≈ 500 г)
+der Platz|n|die Plätze|место; площадь
+das Plätzchen|n|die Plätzchen|местечко (уменьш.)
+die Post|n|—|почта
+das Postamt|n|die Postämter|почтовое отделение
+der Pullover|n|die Pullover|свитер
+die Rathausstraße|n|—|Ратхаусштрассе (улица Ратуши)
+die Rechnung|n|die Rechnungen|счёт
+die Rede|n|die Reden|речь (keine Rede sein — не может быть и речи)
+die Reise|n|die Reisen|поездка, путешествие
+das Reisegeld|n|—|деньги на дорогу
+der Rest|n|die Reste|остаток
+der Rohrpostbrief|n|die Rohrpostbriefe|письмо пневматической почты
+die Ruhe|n|—|покой, тишина (Ruhe geben — успокоиться)
+der Schaffner|n|die Schaffner|кондуктор, проводник
+der Schalter|n|die Schalter|окошко (кассы); выключатель
+der Schein|n|die Scheine|купюра, банкнота
+der Scheunendrescher|n|die Scheunendrescher|молотильщик (wie ein Scheunendrescher essen — есть за троих)
+die Schiene|n|die Schienen|рельс
+das Schild|n|die Schilder|табличка, вывеска
+der Schinken|n|die Schinken|ветчина
+das Schlafzimmer|n|die Schlafzimmer|спальня
+das Schlimmste|n|—|самое худшее
+der Schläfer|n|die Schläfer|спящий
+der Schnellzug|n|die Schnellzüge|скорый поезд
+der Schnurrbart|n|die Schnurrbärte|усы
+der Schnürsenkel|n|die Schnürsenkel|шнурок
+die Schokolade|n|die Schokoladen|шоколад
+der Schornstein|n|die Schornsteine|дымовая труба
+der Schrank|n|die Schränke|шкаф
+der Schuh|n|die Schuhe|ботинок, туфля
+die Schule|n|die Schulen|школа
+das Schulgeld|n|—|плата за обучение
+die Schulter|n|die Schultern|плечо
+der Schurke|n|die Schurken|негодяй (шутл.)
+die Schwester|n|die Schwestern|сестра
+die Schülermütze|n|die Schülermützen|школьная фуражка
+die Seife|n|die Seifen|мыло
+der Seifenschaum|n|—|мыльная пена
+der Sohn|n|die Söhne|сын
+die Sorge|n|die Sorgen|забота, тревога
+die Sorte|n|die Sorten|сорт, вид
+das Stadtviertel|n|die Stadtviertel|городской квартал, район
+die Station|n|die Stationen|станция
+das Stationsschild|n|die Stationsschilder|табличка с названием станции
+das Stockwerk|n|die Stockwerke|этаж
+die Straße|n|die Straßen|улица
+die Straßenbahn|n|die Straßenbahnen|трамвай
+der Strumpf|n|die Strümpfe|чулок; носок
+die Stube|n|die Stuben|комната, горница
+die Stunde|n|die Stunden|час; урок
+das Stück|n|die Stücke|кусок, штука
+der Tag|n|die Tage|день (Guten Tag — добрый день)
+die Tante|n|die Tanten|тётя
+die Tasche|n|die Taschen|карман; сумка
+das Taschentuch|n|die Taschentücher|носовой платок
+die Toilette|n|die Toiletten|туалет
+der Ton|n|die Töne|тон, звук
+die Treppe|n|die Treppen|лестница
+die Träne|n|die Tränen|слеза
+die Tür|n|die Türen|дверь
+die Uhr|n|die Uhren|часы (um zwei Uhr — в два часа)
+der Unsinn|n|—|чепуха, вздор
+der Uppercut|n|die Uppercuts|апперкот (удар в боксе)
+der Vater|n|die Väter|отец
+das Verstehen|n|—|понимание
+das Viertel|n|die Viertel|четверть (Viertel nach eins — четверть второго)
+die Villa|n|die Villen|вилла
+der Wagen|n|die Wagen|вагон; машина; повозка
+der Wagenführer|n|die Wagenführer|вагоновожатый
+die Wagentür|n|die Wagentüren|дверь вагона
+die Wand|n|die Wände|стена
+das Waschbecken|n|die Waschbecken|раковина, умывальник
+das Wasser|n|—|вода
+die Weile|n|—|некоторое время (eine Weile — какое-то время)
+die Welt|n|die Welten|мир, свет
+die Windmühle|n|die Windmühlen|ветряная мельница
+die Woche|n|die Wochen|неделя
+die Wohnung|n|die Wohnungen|квартира
+die Wolle|n|—|шерсть
+das Wurstbrot|n|die Wurstbrote|бутерброд с колбасой
+der Zeigefinger|n|die Zeigefinger|указательный палец
+die Zeit|n|die Zeiten|время
+die Zeitung|n|die Zeitungen|газета
+der Zoo|n|die Zoos|зоопарк (Bahnhof Zoo — вокзал «Зоопарк»)
+der Zug|n|die Züge|поезд
+der Zugführer|n|die Zugführer|начальник поезда
+der Zwanzigmarkschein|n|die Zwanzigmarkscheine|купюра в двадцать марок
+der Zügel|n|die Zügel|вожжи, поводья
+das Gute|n|—|хорошее (der Beste — лучший)
+der Beste|n|die Besten|лучший (ученик)
+der Nächste|n|die Nächsten|следующий
+das Genaue|n|—|точное (nichts Genaues — ничего точного)
+der Rechte|n|—|правый; правая рука
+der Grüß|n|—|привет
+das Steige|n|—|(см. aussteigen)

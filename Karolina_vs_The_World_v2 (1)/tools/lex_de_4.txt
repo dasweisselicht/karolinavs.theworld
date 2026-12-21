@@ -1,0 +1,173 @@
+# ПРЕДЛОГИ (forms: управление)
+ab|prep|+ Dat|с, от (о времени / месте)
+an|prep|+ Dat / Akk|у, на, к
+auf|prep|+ Dat / Akk|на
+aus|prep|+ Dat|из
+bei|prep|+ Dat|у, при
+bis|prep|+ Akk|до
+durch|prep|+ Akk|через, сквозь
+für|prep|+ Akk|для, за
+gegen|prep|+ Akk|против; о (stoßen gegen — наткнуться на)
+hinter|prep|+ Dat / Akk|за, позади
+in|prep|+ Dat / Akk|в
+mit|prep|+ Dat|с
+nach|prep|+ Dat|в (город, страну); после
+neben|prep|+ Dat / Akk|рядом с
+ohne|prep|+ Akk|без
+um|prep|+ Akk|вокруг; в (о времени)
+von|prep|+ Dat|от, из, о
+vor|prep|+ Dat / Akk|перед; назад (vor zwei Tagen)
+wegen|prep|+ Gen|из-за
+zu|prep|+ Dat|к; в (zu Hause — дома)
+zwischen|prep|+ Dat / Akk|между
+über|prep|+ Dat / Akk|над; через; о
+als|prep||в качестве, как
+wie|prep||как
+außer|prep|+ Dat|кроме
+herum|prep||вокруг
+# СОЮЗЫ
+aber|conj||но
+denn|conj||так как, ибо
+doch|conj||однако, но
+oder|conj||или
+sondern|conj||а (после отрицания)
+und|conj||и
+als|conj||когда (однократно в прошлом); чем; как
+bis|conj||пока не
+da|conj||так как
+damit|conj||чтобы
+dass|conj||что, чтобы
+ehe|conj||прежде чем
+falls|conj||в случае если
+nachdem|conj||после того как
+ob|conj||ли (als ob — как будто)
+obwohl|conj||хотя
+ohne|conj||(ohne … zu — не делая)
+um|conj||(um … zu — чтобы)
+warum|conj||почему
+weil|conj||потому что
+wenn|conj||если; когда (повторно)
+wie|conj||как
+wo|conj||где
+woran|conj||о чём, на чём
+wozu|conj||зачем
+während|conj||в то время как
+# АРТИКЛИ / ОПРЕДЕЛИТЕЛИ
+der|det||определённый артикль
+ein|det||неопределённый артикль (один)
+kein|det||никакой, не (отрицание существительного)
+dieser|det||этот
+jeder|det||каждый
+mein|det||мой
+dein|det||твой
+sein|det||его (притяжательное)
+ihr|det||её; их; Ihr — Ваш
+unser|det||наш
+euer|det||ваш
+solcher|det||такой
+aller|det||все, всё
+alle|det||все, всё
+beide|det||оба
+vieler|det||многие
+viel|det||много
+paar|det||несколько (ein paar)
+mancher|det||некоторый, иной
+welcher|det||какой, который
+nichts|det||ничего (nichts Genaues — ничего точного)
+# МЕСТОИМЕНИЯ
+ich|pron|mich, mir|я
+du|pron|dich, dir|ты
+er|pron|ihn, ihm|он
+sie|pron|sie, ihr; Sie — Вы|она; они; Sie — Вы
+es|pron||оно; это
+wir|pron|uns|мы
+ihr|pron|euch|вы (мн. ч.)
+man|pron||(неопределённо-личное: говорят, делают)
+sich|pron||себя, -ся
+der|pron||который; этот, тот
+alle|pron||все; всё (alles)
+beide|pron||оба
+einer|pron||один, кто-то
+jeder|pron||каждый
+jemand|pron||кто-то
+keiner|pron||никто, ни один
+mancher|pron||некоторые, иные
+nichts|pron||ничего
+viel|pron||много
+was|pron||что; что-нибудь
+wer|pron||кто
+welcher|pron||который
+mich|pron||меня
+mir|pron||мне
+dich|pron||тебя
+dir|pron||тебе
+ihn|pron||его
+ihm|pron||ему
+uns|pron||нас, нам
+euch|pron||вас, вам
+pfui|intj||тьфу!
+# ЧИСЛИТЕЛЬНЫЕ
+eins|num||один
+ein|num||один
+zwei|num||два
+drei|num||три
+vier|num||четыре
+fünf|num||пять
+acht|num||восемь
+zehn|num||десять
+zwölf|num||двенадцать
+zwanzig|num||двадцать
+dreiundzwanzig|num||двадцать три
+vierundzwanzig|num||двадцать четыре
+hundert|num||сто
+hundertzwanzig|num||сто двадцать
+hundertvierzig|num||сто сорок
+tausend|num||тысяча
+zwölfhundert|num||тысяча двести
+achtzehn|num||восемнадцать
+siebzehn|num||семнадцать
+# МЕЖДОМЕТИЯ И ЧАСТИЦЫ
+ach|intj||ах!
+au|intj||ой! (от боли)
+brr|intj||тпру! (лошади)
+dalli|intj||живо! быстрей!
+hm|intj||гм
+hoppla|intj||оп-ля!
+hott|intj||но! (понукание лошади)
+hü|intj||но! (понукание лошади)
+na|intj||ну
+puh|intj||уф!
+schwupp|intj||хоп! (внезапное движение)
+wupp|intj||хоп! (внезапное движение)
+jawohl|intj||так точно, да
+bitte|part||пожалуйста
+ja|part||да
+nein|part||нет
+nicht|part||не
+zu|part||частица инфинитива (zu + Infinitiv); слишком
+am|part||(am + превосходная степень)
+# ИМЕНА СОБСТВЕННЫЕ
+Emil|prop||Эмиль
+Tischbein|prop||Тишбайн (фамилия Эмиля)
+Wirth|prop||Вирт (фрау Вирт — жена булочника)
+Grundeis|prop||Грундайс (вор в котелке)
+Kurzhals|prop||Курцхальс (житель Нойштадта)
+Jakob|prop||Якоб (фрау Якоб из Гросс-Грюнау)
+Augustin|prop||Августин (фрау Августин, жена мясника)
+Homburg|prop||Хомбург (фамилия)
+Thomas|prop||Томас (фройляйн Томас)
+Martha|prop||Марта (тётя Эмиля)
+Martina|prop||Мартина (тётя)
+Pony|prop||Пони (Пони Хютхен — кузина Эмиля)
+Hütchen|prop||Хютхен («Шляпка», прозвище кузины)
+Bremser|prop||Бремзер (учитель истории)
+Berlin|prop||Берлин
+Neustadt|prop||Нойштадт (родной город Эмиля)
+Friedrichstraße|prop||Фридрихштрассе (вокзал в Берлине)
+Groß-Grünau|prop||Гросс-Грюнау
+Bäckermeister|prop||пекарь-мастер, булочник (Frau Bäckermeister — жена булочника)
+Fleischermeister|prop||мясник-мастер (Frau Fleischermeister — жена мясника)
+ZOOLOG|prop||Зоологический (ZOOLOG. GARTEN — вокзал Зоологический сад)
+Jeschke|prop||Йешке (фамилия вахмистра)
+Grüß|prop||привет (Grüß Gott)
+I|num||I (римская цифра: часть / глава 1)
